@@ -1,42 +1,54 @@
-# Automation Management Platform
+# Python Software Engineering
 
-Plataforma de automação e gerenciamento multi-instância desenvolvida em Python, utilizando arquitetura modular e processamento assíncrono.
+### Technical Overview
 
-O projeto foi desenvolvido com foco em gerenciamento centralizado, integração com serviços externos, persistência de dados e execução de processos automatizados.
+A software development project focused on Python engineering, modular application design, process automation, and integration between software components.
 
-### Principais características
+This repository presents a high-level overview of the technologies, programming concepts, and engineering practices explored during development, while preserving the confidentiality of the underlying implementation.
 
-- Arquitetura modular e organizada por responsabilidades.
-- Gerenciamento dinâmico de múltiplas instâncias independentes.
-- Processamento assíncrono com asyncio.
-- Integração com APIs externas.
-- Persistência compatível com SQLite e PostgreSQL.
-- Gerenciamento de operações em segundo plano.
-- Geração automatizada de documentos PDF.
-- Processamento e manipulação de imagens.
-- Containerização com Docker.
-- Tratamento de falhas e mecanismos de recuperação.
+## Technologies & Libraries
 
-### Tecnologias utilizadas
+The project incorporates a range of Python technologies and supporting tools:
 
-**Linguagem:** Python 3.11+
+| Technology | Technical Area |
+|---|---|
+| Python 3.11 | Core development |
+| Asyncio | Asynchronous programming |
+| Aiohttp | Asynchronous HTTP communication |
+| Requests | HTTP communication |
+| SQLite | Relational data persistence |
+| PostgreSQL | Relational database management |
+| Psycopg2 | Database connectivity |
+| Pillow | Image manipulation |
+| OpenCV | Computer vision and image processing |
+| NumPy | Numerical computing |
+| Docker | Application containerization |
 
-**Frameworks e bibliotecas:** python-telegram-bot, asyncio, aiohttp, ReportLab, OpenCV e Pillow.
+## Engineering Practices
 
-**Banco de dados:** SQLite e PostgreSQL.
+Development involved the application of several software engineering concepts:
 
-**Infraestrutura:** Docker e Docker Compose.
+- Modular code organization and separation of responsibilities.
+- Asynchronous task execution and concurrency management.
+- Integration with external services through HTTP interfaces.
+- Database connectivity and persistence management.
+- Data processing and manipulation.
+- Error handling and execution reliability.
+- Background task coordination.
+- Containerized application environments.
 
-### Arquitetura
+## Development Approach
 
-O sistema utiliza uma arquitetura modular, com separação entre componentes de entrada, serviços, persistência e gerenciamento de instâncias.
+The project was developed using a modular approach, combining specialized libraries and independent software components.
 
-A comunicação entre os componentes é organizada para permitir reutilização, isolamento de configurações e execução concorrente de tarefas.
+Particular attention was given to code organization, execution management, integration between components, and the reliability of automated processes.
 
-### Sobre a implementação
+## Confidentiality
 
-Este repositório tem finalidade exclusivamente demonstrativa e documental.
+This repository is intended exclusively as a technical presentation.
 
-Por questões de confidencialidade e propriedade da implementação, o código-fonte, as configurações internas e os detalhes operacionais não estão disponíveis publicamente.
+The application's purpose, source code, internal workflows, business rules, operational configurations, and implementation details are intentionally not disclosed.
 
-O conteúdo apresentado descreve as características técnicas e a arquitetura geral do projeto.
+---
+
+**Focus:** Python · Software Engineering · Automation · Asynchronous Programming · System Integration
