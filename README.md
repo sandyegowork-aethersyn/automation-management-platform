@@ -12,7 +12,7 @@ This project demonstrates software engineering practices focused on application 
 
 Explore the technical architecture and engineering concepts behind the platform.
 
-- [Architecture Overview](docs/ARCHITECTURE.md)
+- [Architecture Overview](docs/architecture.md)
 
 The architecture documentation presents the system's logical components, technology stack, integration responsibilities, and architectural principles while preserving proprietary implementation details.
 
